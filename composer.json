@@ -1,0 +1,14 @@
+{
+    "name": "shingoooooon/snippet-share",
+    "description": "Text Snippet Sharing Service",
+    "type": "project",
+    "authors": [
+        {
+            "name": "shingoooooon",
+            "email": "skksb75@gmail.com"
+        }
+    ],
+    "require": {
+        "fakerphp/faker": "^1.24"
+    }
+}

@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS tags (
+    tag_id INT PRIMARY KEY AUTO_INCREMENT,
+    tag_name VARCHAR(50)
+);
